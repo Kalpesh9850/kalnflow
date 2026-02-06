@@ -1,0 +1,2 @@
+# kalnflow
+Business Intelligence startup
